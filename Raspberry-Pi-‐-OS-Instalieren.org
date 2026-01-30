@@ -1,0 +1,12 @@
+Hier sehen Sie anhand von Screenshots wie man mit hilfe des imagers ein OS auf eine SD-Card installiert.
+
+30.01.26 - Denis 
+
+<img width="678" height="477" alt="instal_OS_1png" src="https://github.com/user-attachments/assets/8da4a4f8-ad78-4d22-8bb0-6f04380fd315" />
+<img width="678" height="471" alt="instal_OS_2" src="https://github.com/user-attachments/assets/c5965e70-b09d-473d-819b-8a9cdf9239ff" />
+<img width="678" height="478" alt="instal_OS_3" src="https://github.com/user-attachments/assets/17eacab5-b3e3-4ca5-8405-1f6698d98113" />
+<img width="675" height="473" alt="instal_OS_4" src="https://github.com/user-attachments/assets/4e27ecf5-3a77-4105-8eed-627a4bb98d71" />
+<img width="673" height="456" alt="instal_OS_5" src="https://github.com/user-attachments/assets/af8939e8-9c9b-43ca-ac44-b8f8cc2f5c71" />
+<img width="677" height="402" alt="instal_OS_6" src="https://github.com/user-attachments/assets/363856c0-259d-40c7-bb88-225ddc523355" />
+<img width="682" height="472" alt="instal_OS_7" src="https://github.com/user-attachments/assets/8d3d3f18-666d-4686-8769-201e392fa092" />
+<img width="679" height="471" alt="instal_OS_8" src="https://github.com/user-attachments/assets/aacc214a-fc42-4d18-b96d-888199417b27" />
