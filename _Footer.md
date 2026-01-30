@@ -1,4 +1,1 @@
-hallo ich bin Batu
-ich bin batu und stinke
-
-Daniel Popp ist ein Hampelmann
+Ich Liebe Sie Herr Hey <3
